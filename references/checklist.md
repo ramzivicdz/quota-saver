@@ -8,7 +8,7 @@
 - [ ] No swarm / parallel agents without my explicit approval
 
 ## Every conversation
-- [ ] Fresh start + state file around 200k context
+- [ ] Fresh start + state file proposed at 100k context, mandatory at 150k
 - [ ] Targeted search before reading; partial file reads
 - [ ] Command output filtered; big outputs to files, read excerpts
 - [ ] No giant pastes: excerpt, summary, or file reference instead

@@ -75,7 +75,7 @@ Post-cleanup verification, read-only: modify, delete and disable nothing.
 3. Rules: current size vs before, confirm the full archive exists.
 4. Scheduled tasks: list with schedule and model; confirm no duplicates.
 5. Permanent rules: confirm the model-by-task rule, light-model
-   sub-agents, fresh conversation ~200k, and connector on/off rule are
+   sub-agents, fresh conversation proposed at 100k, mandatory at 150k, and connector on/off rule are
    written in my global rules. Quote each in one line.
 6. Startup base: tokens loaded at conversation start now vs before.
 7. Verdict: total estimated saving, and what still consumes the most,
