@@ -20,6 +20,8 @@ parallel, never a swarm without my explicit approval.
 Exception: scheduled tasks do not wait for confirmation (nobody is there
 to switch); they are pinned to the light model.
 At the end of each task, tell me the next proposed task with its category.
-Around 200k context: write ETAT.md (goal, done, decisions, files, next
-step) and tell me to open a fresh conversation that reads it.
+Fresh conversation rule: at ~100k context, write STATE.md (goal, done,
+decisions, files, next step) and propose opening a fresh conversation
+that reads it. If I decline, insist at 150k: the switch is mandatory
+there, every message beyond re-reads a huge history.
 ```

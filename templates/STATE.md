@@ -1,6 +1,6 @@
 # STATE — [project name]
 
-> Written when context hits ~200k. Next conversation: read this file and continue.
+> Written when context hits ~100k (switch mandatory at 150k). Next conversation: read this file and continue.
 
 ## Goal
 [One sentence: what we are building and why.]
