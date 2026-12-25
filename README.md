@@ -2,7 +2,6 @@
 
 # Quota Saver 🛟
 
-[Français](README.fr.md)
 
 **Your AI coding agent eats your quota in 2 hours? This skill finds why — with numbers — and fixes it, without deleting anything.**
 
@@ -72,8 +71,8 @@ install the rules from `templates/` into your global instructions.
 - `references/checklist.md` — one-page quota hygiene checklist
 - `templates/model-by-task-rule.md` — permanent model-switch rule
 - `templates/connector-rule.md` — plugin/connector on/off discipline, both ways
-- `templates/install-and-cache-rule.md` — install à la carte + cache cleanup with permission
-- `templates/ETAT.md` — state-file template for fresh conversations
+- `templates/install-and-cache-rule.md` — install a la carte + cache cleanup with permission
+- `templates/STATE.md` — state-file template for fresh conversations
 
 ## License
 

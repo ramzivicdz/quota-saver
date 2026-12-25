@@ -111,8 +111,8 @@ with their tool's real model names:
 
 ### Step 3 — Fresh conversations
 
-- Around **200k context** (or the tool's expensive zone), write `ETAT.md`
-  / `STATE.md` from `templates/ETAT.md`, restart fresh reading it.
+- Around **200k context** (or the tool's expensive zone), write `STATE.md`
+  / `STATE.md` from `templates/STATE.md`, restart fresh reading it.
 - One project per session; close or shelve the others.
 
 ### Step 4 — Plugins, skills, MCP, connectors (reversible)
@@ -128,7 +128,7 @@ with their tool's real model names:
   deactivate the moment it ends, every time, without exception.
   Scheduled tasks degrade gracefully when a connector is off and never
   publish without an explicit human yes.
-- Install à la carte (`templates/install-and-cache-rule.md`): before
+- Install a la carte (`templates/install-and-cache-rule.md`): before
   installing any pack, list its contents and enable only the parts that
   serve current projects. Whole packs of hundreds of skills load into
   every conversation and blow customization budgets for nothing.
