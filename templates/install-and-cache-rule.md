@@ -1,6 +1,6 @@
 # Permanent rules: install only what you need + cache cleanup
 
-## Install à la carte, never the whole pack by default
+## Install a la carte, never the whole pack by default
 
 Skill/plugin packs often bundle hundreds of skills (marketing, finance,
 legal, other stacks…) when a project needs three of them. Installing
