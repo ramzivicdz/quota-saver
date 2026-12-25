@@ -1,3 +1,5 @@
+![Quota Saver](assets/banner.png)
+
 # Quota Saver 🛟
 
 **Your AI coding agent eats your quota in 2 hours? This skill finds why — with numbers — and fixes it, without deleting anything.**
@@ -23,6 +25,10 @@ audits the complete map before touching anything.
   big model, publish-without-a-gate
 - **Workflow habits** — wholesale test loops, full rewrites vs diffs,
   premium features where a plain answer suffices
+
+![Before / after](assets/before-after.png)
+
+![How it works](assets/how-it-works.png)
 
 ## What it installs
 
