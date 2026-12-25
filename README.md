@@ -37,8 +37,8 @@ audits the complete map before touching anything.
 
 1. **Model-by-task rule** — the agent classifies every task (LIGHT vs BIG
    JOB) and asks *you* to switch models before starting. You stay chef.
-2. **Fresh-conversation discipline** — state file + restart around 200k
-   context instead of 300k-token threads.
+2. **Fresh-conversation discipline** — state file + restart proposed at 100k
+   context, mandatory at 150k, instead of 300k-token threads.
 3. **Reversible cleanup** — disable plugin packs, shelve unused skills,
    connectors off by default with activate/deactivate reminders.
    **Nothing is deleted, ever.**

@@ -39,7 +39,7 @@ Audit ALL of these; any subset can be the problem for a given user.
 
 ### B. Conversation shape
 - Very long threads: every call re-reads the whole history; cost per call
-  grows with context. Calls above ~200k context dominate total spend.
+  grows with context. Calls above ~100k context dominate total spend.
 - Compaction does not refund the climb to get there.
 - Resuming stale threads after long pauses instead of restarting fresh
   with a state file.
@@ -111,8 +111,12 @@ with their tool's real model names:
 
 ### Step 3 — Fresh conversations
 
-- Around **200k context** (or the tool's expensive zone), write `STATE.md`
-  / `STATE.md` from `templates/STATE.md`, restart fresh reading it.
+- **Propose the switch at 100k context, mandatory at 150k.** At ~100k,
+  write `STATE.md` from `templates/STATE.md` and propose a fresh
+  conversation reading it. If the user declines, insist at 150k: beyond
+  that, every message re-reads a huge history and cost per call explodes.
+  100k is the sweet spot: half the per-message cost of 200k, and one
+  well-scoped task fits easily inside it.
 - One project per session; close or shelve the others.
 
 ### Step 4 — Plugins, skills, MCP, connectors (reversible)

@@ -23,7 +23,7 @@ Compatible avec tous les outils d'agents (Claude Code, Antigravity, Cursor, Code
 ## Ce qu'il installe
 
 1. **Règle modèle par tâche** : l'agent classe chaque tâche (LÉGÈRE ou GROS CHANTIER) et te demande de basculer avant de commencer. Tu restes le chef.
-2. **Conversations fraîches** : fichier d'état + redémarrage vers 200k de contexte.
+2. **Conversations fraîches** : fichier d'état + redémarrage proposé à 100k de contexte, obligatoire à 150k.
 3. **Ménage réversible** : désactiver les packs, ranger les skills inutiles, connecteurs éteints par défaut avec rappels activer/désactiver. **Rien n'est supprimé, jamais.**
 4. **Installation à la carte** : seulement les parties du pack qui servent à tes projets.
 5. **Nettoyage des caches avec permission** : liste avec tailles, demande avant de toucher.
