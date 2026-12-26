@@ -132,6 +132,12 @@ with their tool's real model names:
   deactivate the moment it ends, every time, without exception.
   Scheduled tasks degrade gracefully when a connector is off and never
   publish without an explicit human yes.
+- One-click toggles: the user never hunts through settings. Whenever a
+  plugin/MCP/connector must go on or off, the agent offers a clickable
+  option in the chat and toggles it itself when the tool allows it
+  (config/CLI/settings edit), confirming the new state. If only a
+  manual toggle exists, give the exact click path in one line. Never
+  just write "deactivate [NAME]" and leave the user to find it.
 - Install a la carte (`templates/install-and-cache-rule.md`): before
   installing any pack, list its contents and enable only the parts that
   serve current projects. Whole packs of hundreds of skills load into

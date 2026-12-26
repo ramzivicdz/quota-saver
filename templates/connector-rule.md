@@ -22,3 +22,20 @@ Scheduled tasks run without me: if a needed connector is disabled,
 prepare the files locally and note the pending items instead of failing
 or publishing. Never publish or send without my explicit yes.
 ```
+
+## One-click activation / deactivation (added 2026-12-26)
+
+The user should never hunt through settings menus. Whenever a plugin,
+MCP server or connector must be activated or deactivated:
+- If the tool lets the agent toggle it directly (config file, CLI,
+  settings the agent can edit), the agent does it itself after a
+  one-click approval from the user, then confirms the new state.
+- If the tool only allows a manual toggle, the agent presents a
+  clickable option in the chat ("Activate [NAME] for me" /
+  "Deactivate [NAME] for me") whenever the interface supports
+  options/buttons, and otherwise gives the exact click path, one
+  line, no menu hunting.
+- Never just write "deactivate [NAME]" and leave the user to find it.
+  Offer the click, do the work, confirm it is done.
+- Same in both directions: activation before the task, deactivation
+  the moment it ends.
