@@ -138,6 +138,12 @@ with their tool's real model names:
   (config/CLI/settings edit), confirming the new state. If only a
   manual toggle exists, give the exact click path in one line. Never
   just write "deactivate [NAME]" and leave the user to find it.
+- Minimum authorisations: for any action needing user approvals or
+  cards, first find the route needing the fewest, group calls and
+  prepare everything before starting. Announce the exact number before
+  starting and wait for the go on that number. If the count would
+  exceed the announcement, or one job needs many cards, stop and
+  propose a route with fewer. Never a surprise click.
 - Install a la carte (`templates/install-and-cache-rule.md`): before
   installing any pack, list its contents and enable only the parts that
   serve current projects. Whole packs of hundreds of skills load into

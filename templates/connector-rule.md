@@ -39,3 +39,18 @@ MCP server or connector must be activated or deactivated:
   Offer the click, do the work, confirm it is done.
 - Same in both directions: activation before the task, deactivation
   the moment it ends.
+
+## Minimum authorisations (added 2026-12-27)
+
+The user should click as little as possible. For any action that needs
+user authorisations, approval cards or permission prompts:
+- First find the route that needs the fewest authorisations. Group
+  calls, compress assets and prepare everything before starting, so
+  one approval covers the whole batch.
+- Announce the exact number of authorisations before starting, with
+  the chosen route, and wait for the user's go on that number.
+- If the count would exceed what was announced, or a route needs many
+  authorisations for one job (for example 10 cards for one deploy),
+  stop and propose a route with fewer authorisations before continuing.
+- Never a surprise click, never deploy or publish beyond the announced
+  count without a new explicit go.
