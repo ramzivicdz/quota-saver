@@ -2,7 +2,13 @@
 
 # Quota Saver 🛟
 
+[![Licence : MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Dernière version](https://img.shields.io/github/v/release/ramzivicdz/quota-saver)](https://github.com/ramzivicdz/quota-saver/releases/latest)
+[![Dernier commit](https://img.shields.io/github/last-commit/ramzivicdz/quota-saver)](https://github.com/ramzivicdz/quota-saver/commits/main)
+
 [English](README.md)
+
+**⬇️ [Télécharger Quota Saver (zip, dernière version)](https://github.com/ramzivicdz/quota-saver/releases/latest)** — aucun code à toucher. Tu dézippes, tu copies le dossier dans les skills de ton agent, c'est fini.
 
 **Ton agent IA mange ton quota en 2 heures ? Ce skill trouve pourquoi, avec des chiffres, et le corrige, sans rien supprimer.**
 
@@ -29,7 +35,37 @@ Compatible avec tous les outils d'agents (Claude Code, Antigravity, Cursor, Code
 5. **Nettoyage des caches avec permission** : liste avec tailles, demande avant de toucher.
 6. **Vérification** : chiffres avant/après, honnêtes même quand un ménage ne gagne rien.
 
+## C'est sûr ? Ce qu'il ne fait PAS
+
+Quota Saver, c'est du Markdown : des règles et des prompts. Aucun
+exécutable, aucun installateur, aucun compte, aucune clé API, rien
+n'est envoyé nulle part.
+
+- **Audit d'abord, en lecture seule.** Il mesure et te rapporte avant
+  de toucher quoi que ce soit. Tu valides chaque étape.
+- **Rien n'est supprimé, jamais.** Désactiver, archiver, ranger dans
+  un dossier `-off`. Tout est réversible en moins d'une minute.
+- **Tu restes le chef des modèles.** L'agent classe chaque tâche et te
+  demande de basculer ; il ne brûle jamais le gros modèle en silence.
+- **Chiffres honnêtes.** Faits mesurés séparés des estimations, y
+  compris « ce ménage n'a rien gagné » quand c'est la vérité.
+- Un bug ou une fuite de quota manquée ?
+  [Ouvre une Issue](https://github.com/ramzivicdz/quota-saver/issues) —
+  réponse et fermeture en public.
+
 ## Installation
+
+### Le plus simple : télécharger le zip (sans code)
+
+1. Va dans **[Releases → Latest](https://github.com/ramzivicdz/quota-saver/releases/latest)**
+2. Dans **Assets**, télécharge `quota-saver.zip` (pas le zip du code source)
+3. Dézippe, puis copie le dossier `quota-saver/` comme ci-dessous selon ton outil
+
+### Ou laisse ton IA l'installer
+
+Donne le lien de ce dépôt à ton agent et dis-lui : « Installe-moi ce
+skill : lis d'abord le README, explique-moi ce que tu vas copier et
+où, puis installe. Audit en lecture seule d'abord, ne supprime rien. »
 
 ### Claude Code
 Copie `quota-saver/` dans `~/.claude/skills/`, puis demande : « Utilise quota-saver : audite ma consommation de tokens, en lecture seule. »
@@ -42,4 +78,7 @@ Colle le prompt d'audit générique de `references/audit-prompts.md`, puis insta
 
 ## Licence
 
-MIT — utilise-le, forke-le, partage-le. S'il sauve ton quota, mets une étoile ⭐
+MIT — utilise-le, forke-le, partage-le, même dans tes projets
+commerciaux (garde la mention de licence ; aucune garantie). S'il
+sauve ton quota, mets une étoile ⭐ et raconte tes chiffres
+avant/après dans une Issue.
